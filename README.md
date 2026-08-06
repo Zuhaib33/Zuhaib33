@@ -1,6 +1,6 @@
 # 💫 About Me:
-Hi, I'm M.Zuhaib, a Full-Stack Software Engineer and BSCS <br>student (UE'26) based in Lahore, Pakistan. I build<br> high-performance, scalable web applications - from<br> pixel-perfect frontends to production-ready backend<br> systems. I focus on writing clean, maintainable code and <br>continuously improving my problem-solving and system <br>design skills. I enjoy building real-world projects, contributing<br> to open source, and collaborating on impactful ideas.
 
+Hi, I'm M.Zuhaib, a Full-Stack Software Engineer and BSCS student (UE'26) based in Lahore, Pakistan. I build high-performance, scalable web applications - from pixel-perfect frontends to production-ready backend systems. I focus on writing clean, maintainable code and continuously improving my problem-solving and system design skills. I enjoy building real-world projects, contributing to open source, and collaborating on impactful ideas.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m.zuhaib414) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-zuhaib-zulfiqar-39114336a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:m.zuhaibofficial@gmail.com) 
